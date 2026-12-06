@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,13 +9,15 @@
 <meta name="author" content="Befikir Shimelis">
 <title>Befikir Shimelis | Portfolio</title>
 <link rel="icon" type="image/png" href="images/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header>
 <canvas id="logo" width="120" height="120">Befikir Shimelis logo</canvas>
 <h1>Befikir Shimelis</h1>
-<p>Software Engineering student and full-stack web developer.</p>
-<button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+<p class="tagline">Software Engineering student and full-stack web developer.</p>
+<button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
 <dialog id="hireDialog">
 <h2>Available for internships</h2>
 <p>I am available for internships and freelance web projects.</p>
@@ -223,8 +226,8 @@ Your browser does not support the audio element.
 <label for="copy">I would like a copy of my message.</label>
 <br><br>
 </fieldset>
-<button type="submit">Submit</button>
-<button type="reset">Reset</button>
+<button type="submit" class="btn">Submit</button>
+<button type="reset" class="btn btn-secondary">Reset</button>
 </form>
 </section>
 </main>
