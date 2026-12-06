@@ -1,9 +1,14 @@
 
+* {
+    box-sizing: border-box;
+}
+
 html {
     font-size: 16px;
 }
 
 body {
+    margin: 0;
     background-color: #f4f6f9;
     color: #22313f;
     font-family: 'Poppins', Arial, sans-serif;
@@ -71,6 +76,8 @@ pre {
     font-size: 1rem;
     border: none;
     cursor: pointer;
+    padding: 0.6rem 1.2rem;
+    margin: 0.5rem 0.25rem 0 0;
 }
 
 .btn-secondary {
@@ -79,16 +86,31 @@ pre {
 
 .card {
     background-color: white;
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    border: 1px solid #d5dde8;
 }
 
 #contact {
-    background-color: #e8eef6;
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.88),
+            rgba(255, 255, 255, 0.88)
+        ),
+        url("../images/contact-bg.webp");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 nav a {
     font-weight: 600;
     text-transform: uppercase;
     font-size: 0.9rem;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin: 0.25rem;
+    border: 2px solid #1f5fa8;
 }
 
 .card > p {
@@ -105,4 +127,220 @@ legend ~ label {
 
 h1 {
     font-weight: 700;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    border: 2px solid #1f5fa8;
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 0.4rem;
+}
+
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
+}
+
+[class*="btn"] {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+a[href^="https"]::after {
+    content: "  ↗";
+}
+
+a[href^="mailto"]::before {
+    content: "  ✉";
+}
+
+a[href^="tel"]::before {
+    content: "  ☎ ";
+}
+
+a[download]::before {
+    content: "  ⬇ ";
+}
+
+h2::before {
+    content: "// ";
+    color: hsl(37, 91%, 55%);
+}
+
+h2 + p::first-line {
+    font-weight: 600;
+}
+
+a:link {
+    color: #1f5fa8;
+}
+
+a:visited {
+    color: #6a3fa0;
+}
+
+a:hover {
+    color: hsl(37, 91%, 45%);
+    text-decoration: underline;
+}
+
+a:active {
+    color: #b03a2e;
+}
+
+.btn:hover {
+    background-color: #174a84;
+}
+
+.btn-secondary:hover {
+    background-color: #445566;
+}
+
+ol li:first-child {
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eef2f7;
+}
+
+.card:hover {
+    background-color: #eef2f7;
+}
+
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-image:
+        url("../images/pattern.png"),
+        linear-gradient(135deg, #1f5fa8, #0b2d55);
+    color: white;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+    background-color: #22313f;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+#logo,
+header img {
+    display: block;
+    margin: 0 auto 1rem;
+}
+
+header img {
+    border: 4px solid white;
+    border-radius: 50%;
+}
+
+nav a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin: 0.25rem;
+    border: 2px solid #1f5fa8;
+}
+
+label[for^="lvl"] {
+    display: inline-block;
+    width: 7rem;
+}
+
+section,
+aside {
+    margin: 2rem 0;
+    padding: 1.5rem;
+}
+
+aside {
+    border-left: 6px solid hsl(37, 91%, 55%);
+    background-image:
+        radial-gradient(circle at top left, #fff3dc, white 70%);
+}
+
+.card img,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+iframe {
+    display: block;
+    max-width: 100%;
+}
+
+fieldset {
+    margin: 0 0 1rem;
+    padding: 1rem;
+    border: 2px solid #d5dde8;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 1rem 0;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #c5d0de;
+    padding: 0.5rem 0.75rem;
+}
+
+caption {
+    font-weight: 600;
+    padding: 0.5rem;
+}
+
+ul ul {
+    list-style-type: square;
+}
+
+header h1 {
+    color: white;
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+header nav a:link,
+header nav a:visited {
+    color: white;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+header .btn {
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+}
+
+dialog::backdrop {
+    background-color: rgba(11, 45, 85, 0.6);
+}
+
+.card img {
+    opacity: 0.85;
+}
+
+.card:hover img {
+    opacity: 1;
 }
