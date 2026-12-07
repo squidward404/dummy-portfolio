@@ -89,6 +89,8 @@ pre {
     padding: 1rem 1.5rem;
     margin: 1rem 0;
     border: 1px solid #d5dde8;
+    overflow: auto;
+    position: relative;
 }
 
 #contact {
@@ -318,14 +320,16 @@ header .tagline {
     color: rgba(255, 255, 255, 0.85);
 }
 
-header nav a:link,
-header nav a:visited {
+nav a:link,
+nav a:visited {
     color: white;
     border-color: rgba(255, 255, 255, 0.6);
 }
 
-header nav a:hover {
+nav a:hover {
     background-color: rgba(255, 255, 255, 0.15);
+    position: relative;
+    top: -3px;
 }
 
 header .btn {
@@ -351,10 +355,7 @@ dialog::backdrop {
     margin: 0 1.5rem 1rem 0;
 }
 
-.card {
-    overflow: auto;
-}
-
+.card h3,
 .card details {
     clear: both;
 }
@@ -364,4 +365,61 @@ pre {
     color: #e4e9f0;
     padding: 1rem;
     overflow: auto;
+}
+
+body > nav {
+    position: sticky;
+    top: 0;
+    background-color: #0b2d55;
+    text-align: center;
+    padding: 0.5rem;
+    z-index: 100;
+}
+
+a.back-to-top {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    z-index: 100;
+}
+
+.badge {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 1rem;
+}
+
+.thanks-page {
+    position: relative;
+    min-height: 60vh;
+}
+
+.thanks-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 420px;
+    padding: 2rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+    text-align: center;
+}
+
+.thanks-box h1 {
+    color: #1f5fa8;
+}
+
+.thanks-box h2 {
+    font-size: 1.3rem;
 }

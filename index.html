@@ -2,6 +2,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<style>
+h1 {
+    color: purple;
+}
+
+p {
+    font-size: 18px;
+}
+</style>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Portfolio of Befikir Shimelis, a Software Engineering student and full-stack web developer.">
@@ -9,21 +18,21 @@
 <meta name="author" content="Befikir Shimelis">
 <title>Befikir Shimelis | Portfolio</title>
 <link rel="icon" type="image/png" href="images/favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header>
+<header id="top">
 <canvas id="logo" width="120" height="120">Befikir Shimelis logo</canvas>
 <h1>Befikir Shimelis</h1>
-<p class="tagline">Software Engineering student and full-stack web developer.</p>
-<button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+<p>Software Engineering student and full-stack web developer.</p>
+<button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
 <dialog id="hireDialog">
 <h2>Available for internships</h2>
 <p>I am available for internships and freelance web projects.</p>
 <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
 <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
 </dialog>
+</header>
 <nav>
 <a href="#about">About</a>
 <a href="#skills">Skills</a>
@@ -31,7 +40,6 @@
 <a href="#education">Education</a>
 <a href="#contact">Contact</a>
 </nav>
-</header>
 <main>
 <section id="about">
 <h2>About Me</h2>
@@ -108,7 +116,7 @@ Your browser does not support the audio element.
 <hr>
 <section id="projects">
 <h2>Projects</h2>
-<table>
+<table border="1">
 <caption>Project Summary</caption>
 <thead>
 <tr><th>Project</th><th>Description</th><th>Technology</th></tr>
@@ -135,7 +143,7 @@ Your browser does not support the audio element.
 <progress id="degree" value="40" max="100">40%</progress> 40%
 </p>
 <h3>Academic Record</h3>
-<table>
+<table border="1">
 <caption>Academic Course Summary</caption>
 <thead>
 <tr><th>Year</th><th>Semester</th><th>Course</th><th>Credit Hours</th><th>Grade</th></tr>
@@ -226,8 +234,8 @@ Your browser does not support the audio element.
 <label for="copy">I would like a copy of my message.</label>
 <br><br>
 </fieldset>
-<button type="submit" class="btn">Submit</button>
-<button type="reset" class="btn btn-secondary">Reset</button>
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
 </form>
 </section>
 </main>
@@ -264,5 +272,6 @@ chartCtx.fillText("HTML", 50, 145);
 chartCtx.fillText("Python", 140, 145);
 chartCtx.fillText("JavaScript", 230, 145);
 </script>
+<a href="#top" class="back-to-top">↑ Top</a>
 </body>
 </html>
