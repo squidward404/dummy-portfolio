@@ -344,3 +344,24 @@ dialog::backdrop {
 .card:hover img {
     opacity: 1;
 }
+
+.screenshot {
+    float: left;
+    width: 45%;
+    margin: 0 1.5rem 1rem 0;
+}
+
+.card {
+    overflow: auto;
+}
+
+.card details {
+    clear: both;
+}
+
+pre {
+    background-color: #22313f;
+    color: #e4e9f0;
+    padding: 1rem;
+    overflow: auto;
+}
