@@ -64,6 +64,8 @@ Your browser does not support the audio element.
 <hr>
 <section id="skills">
 <h2>Skills</h2>
+<div class="skills-grid">
+<div>
 <h3>Programming Skills</h3>
 <ul>
 <li>Programming
@@ -83,31 +85,34 @@ Your browser does not support the audio element.
 <li>Cybersecurity</li>
 <li>Linux and Bash</li>
 </ul>
+</div>
+<div>
 <h3>Skill Levels</h3>
-
 <p class="skill-level">
-    <label for="lvl-html">HTML</label>
-    <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+<label for="lvl-html">HTML</label>
+<meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
 </p>
-
 <p class="skill-level">
-    <label for="lvl-python">Python</label>
-    <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+<label for="lvl-python">Python</label>
+<meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
 </p>
-
 <p class="skill-level">
-    <label for="lvl-js">JavaScript</label>
-    <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
+<label for="lvl-js">JavaScript</label>
+<meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
 </p>
 <h3>My Skills Chart</h3>
 <canvas id="skillsChart" width="300" height="150">A chart showing my skill levels.</canvas>
-<h3>Learning Roadmap</h3>
+</div>
+<div>
+<h3>My Learning Roadmap</h3>
 <ol>
 <li>Improve programming fundamentals</li>
 <li>Learn advanced data structures and algorithms</li>
 <li>Build full-stack applications</li>
 <li>Explore cybersecurity</li>
 </ol>
+</div>
+<div>
 <h3>Tools I Use</h3>
 <dl>
 <dt>Visual Studio Code</dt>
@@ -117,23 +122,33 @@ Your browser does not support the audio element.
 <dt>Git and GitHub</dt>
 <dd>For version control and collaboration.</dd>
 </dl>
+</div>
+</div>
 </section>
 <hr>
 <section id="projects">
 <h2>Projects</h2>
-<table border="1">
-<caption>Project Summary</caption>
-<thead>
-<tr><th>Project</th><th>Description</th><th>Technology</th></tr>
-</thead>
-<tbody>
-<tr><td>WIFI Crasher</td><td>Wi-Fi security testing tool.</td><td>Python</td></tr>
-<tr><td>Project Delta</td><td>Network scanner and DNS tracker.</td><td>C++</td></tr>
-<tr><td>Dino Game</td><td>A simple dinosaur game.</td><td>C++</td></tr>
-<tr><td>Campus Cashmap</td><td>A PWA for tracking student expenses.</td><td>Web Technologies</td></tr>
-</tbody>
-</table>
-<p><a href="projects.html">View detailed project information</a></p>
+<div class="project-grid">
+<article class="card">
+<h3>WIFI Crasher</h3>
+<img src="images/project-wifi-crasher.png" alt="WIFI Crasher project" width="300">
+<p>A Python-based project focused on learning about wireless network security.</p>
+<p><strong>Technology:</strong> Python</p>
+</article>
+<article class="card">
+<h3>Project Delta</h3>
+<img src="images/project-delta.png" alt="Project Delta" width="300">
+<p>A C++ project focused on network scanning and DNS tracking.</p>
+<p><strong>Technology:</strong> C++</p>
+</article>
+<article class="card">
+<h3>Dino Game</h3>
+<img src="images/project-dino-game.png" alt="Dino Game project" width="300">
+<p>A simple dinosaur game developed using C++.</p>
+<p><strong>Technology:</strong> C++</p>
+</article>
+</div>
+<p><a href="projects.html">See all my projects</a></p>
 </section>
 <hr>
 <section id="education">
