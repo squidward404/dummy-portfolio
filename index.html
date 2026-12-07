@@ -2,15 +2,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<style>
-h1 {
-    color: purple;
-}
-
-p {
-    font-size: 18px;
-}
-</style>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Portfolio of Befikir Shimelis, a Software Engineering student and full-stack web developer.">
@@ -23,9 +14,12 @@ p {
 <body>
 <header id="top">
 <canvas id="logo" width="120" height="120">Befikir Shimelis logo</canvas>
+<img src="images/profile.jpg" alt="Profile picture of Befikir Shimelis" width="120" height="120">
+<div class="hero-text">
 <h1>Befikir Shimelis</h1>
-<p>Software Engineering student and full-stack web developer.</p>
+<p class="tagline">Software Engineering student and full-stack web developer.</p>
 <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+</div>
 <dialog id="hireDialog">
 <h2>Available for internships</h2>
 <p>I am available for internships and freelance web projects.</p>
@@ -43,7 +37,6 @@ p {
 <main>
 <section id="about">
 <h2>About Me</h2>
-<img src="images/profile.jpg" alt="Profile picture of Befikir Shimelis" width="180">
 <p>I am a third-year Software Engineering student at Addis Ababa Science and Technology University. I enjoy building websites and learning how technology can solve real-world problems.</p>
 <p>I am interested in full-stack web development, programming and cybersecurity.</p>
 <h3>Programming Languages</h3>
@@ -91,9 +84,21 @@ Your browser does not support the audio element.
 <li>Linux and Bash</li>
 </ul>
 <h3>Skill Levels</h3>
-<p><label for="lvl-html">HTML</label> <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter></p>
-<p><label for="lvl-python">Python</label> <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter></p>
-<p><label for="lvl-js">JavaScript</label> <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter></p>
+
+<p class="skill-level">
+    <label for="lvl-html">HTML</label>
+    <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+</p>
+
+<p class="skill-level">
+    <label for="lvl-python">Python</label>
+    <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+</p>
+
+<p class="skill-level">
+    <label for="lvl-js">JavaScript</label>
+    <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
+</p>
 <h3>My Skills Chart</h3>
 <canvas id="skillsChart" width="300" height="150">A chart showing my skill levels.</canvas>
 <h3>Learning Roadmap</h3>
@@ -162,10 +167,13 @@ Your browser does not support the audio element.
 <hr>
 <section id="contact">
 <h2>Contact Me</h2>
+<div class="contact-links">
 <p>Email: <a href="mailto:befikirshimelis20@gmail.com">befikirshimelis20@gmail.com</a></p>
 <p>Phone: <a href="tel:+251966734773">+251&nbsp;966&nbsp;734&nbsp;773</a></p>
 <p>GitHub: <a href="https://github.com/squidward404" target="_blank">squidward404</a></p>
 <p>LinkedIn: <a href="https://www.linkedin.com/in/befikir-shimelis" target="_blank">LinkedIn Profile</a></p>
+<p>CV: <a href="files/cv.pdf" download>Download CV</a></p>
+</div>
 <h3>Connect With Me</h3>
 <img src="images/connect-banner.png" alt="Contact links to GitHub, LinkedIn and email" usemap="#contactmap" width="600" height="200">
 <map name="contactmap">
