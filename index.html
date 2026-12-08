@@ -14,15 +14,22 @@
 <body>
 <header id="top">
     <canvas id="logo" width="120" height="120">Befikir Shimelis logo</canvas>
-    <h1>Befikir Shimelis</h1>
-    <p class="tagline">Software Engineering student and full-stack web developer.</p>
-    <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
-    <dialog id="hireDialog">
-        <h2>Available for internships</h2>
-        <p>I am available for internships and freelance web projects.</p>
-        <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
-        <button type="button" class="btn" onclick="document.getElementById('hireDialog').close()">Close</button>
-    </dialog>
+
+    <div class="hero-text">
+        <h1>Befikir Shimelis</h1>
+        <img src="images/profile.jpg" alt="Profile picture of Befikir Shimelis" class="profile-photo" width="180" height="180">
+        <p class="tagline">Software Engineering student and full-stack web developer.</p>
+
+        <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+
+        <dialog id="hireDialog">
+            <h2>Available for internships</h2>
+            <p>I am available for internships and freelance web projects.</p>
+            <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
+            <button type="button" class="btn" onclick="document.getElementById('hireDialog').close()">Close</button>
+        </dialog>
+    </div>
+
     <nav>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
@@ -35,7 +42,6 @@
 <main>
     <section id="about">
         <h2>About Me</h2>
-        <img src="images/profile.jpg" alt="Profile picture of Befikir Shimelis" width="180">
         <p>I am a third-year Software Engineering student at Addis Ababa Science and Technology University. I enjoy building websites and learning how technology can solve real-world problems.</p>
         <p>I am interested in full-stack web development, programming and cybersecurity.</p>
 
@@ -241,7 +247,7 @@
     <section id="contact">
         <h2>Contact Me</h2>
         <p>Email: <a href="mailto:befikirshimelis20@gmail.com">befikirshimelis20@gmail.com</a></p>
-        <p>Phone: <a href="tel:+251966734773">+251&nbsp;966&nbsp;734&nbsp;773</a></p>
+        <p>Phone: <a href="tel:+251966734773">+251 966 734 773</a></p>
         <p>GitHub: <a href="https://github.com/squidward404" target="_blank">squidward404</a></p>
         <p>LinkedIn: <a href="https://www.linkedin.com/in/befikir-shimelis" target="_blank">LinkedIn Profile</a></p>
 
@@ -329,6 +335,8 @@
     <p>Last updated: <time datetime="2026-11-05">5 November 2026</time></p>
     <a href="#top">Back to Top</a>
 </footer>
+
+<a href="#top" class="back-to-top">↑ Top</a>
 
 <script>
 const canvas = document.getElementById('logo');
