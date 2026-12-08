@@ -2,274 +2,338 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfolio of Befikir Shimelis, a Software Engineering student and full-stack web developer.">
-<meta name="keywords" content="Befikir Shimelis, portfolio, software engineering, web development, programming">
-<meta name="author" content="Befikir Shimelis">
-<title>Befikir Shimelis | Portfolio</title>
-<link rel="icon" type="image/png" href="images/favicon.png">
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Befikir Shimelis, a Software Engineering student and full-stack web developer.">
+    <meta name="keywords" content="Befikir Shimelis, portfolio, software engineering, web development, programming">
+    <meta name="author" content="Befikir Shimelis">
+    <title>Befikir Shimelis | Portfolio</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header id="top">
-<canvas id="logo" width="120" height="120">Befikir Shimelis logo</canvas>
-<img src="images/profile.jpg" alt="Profile picture of Befikir Shimelis" width="120" height="120">
-<div class="hero-text">
-<h1>Befikir Shimelis</h1>
-<p class="tagline">Software Engineering student and full-stack web developer.</p>
-<button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
-</div>
-<dialog id="hireDialog">
-<h2>Available for internships</h2>
-<p>I am available for internships and freelance web projects.</p>
-<p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
-<button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
-</dialog>
+    <canvas id="logo" width="120" height="120">Befikir Shimelis logo</canvas>
+    <h1>Befikir Shimelis</h1>
+    <p class="tagline">Software Engineering student and full-stack web developer.</p>
+    <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+    <dialog id="hireDialog">
+        <h2>Available for internships</h2>
+        <p>I am available for internships and freelance web projects.</p>
+        <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
+        <button type="button" class="btn" onclick="document.getElementById('hireDialog').close()">Close</button>
+    </dialog>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
-<nav>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#education">Education</a>
-<a href="#contact">Contact</a>
-</nav>
+
 <main>
-<section id="about">
-<h2>About Me</h2>
-<p>I am a third-year Software Engineering student at Addis Ababa Science and Technology University. I enjoy building websites and learning how technology can solve real-world problems.</p>
-<p>I am interested in full-stack web development, programming and cybersecurity.</p>
-<h3>Programming Languages</h3>
-<p>Python, C++, Bash, C and JavaScript.</p>
-<h3>Fun Fact</h3>
-<p>I drink around 2 litres of H<sub>2</sub>O while coding.</p>
-<h3>Currently Reading</h3>
-<p><cite>Clean Code</cite> by Robert C. Martin.</p>
-<p>My favourite tag is &lt;main&gt;, because it tells the browser where the important content is &amp; helps screen readers.</p>
-<h3>Hear My Introduction</h3>
-<audio controls>
-<source src="media/intro.mp3" type="audio/mpeg">
-Your browser does not support the audio element.
-</audio>
-</section>
-<aside>
-<h2>What Inspires Me</h2>
-<blockquote>
-"The best way to predict the future is to invent it."
-<cite>— Alan Kay</cite>
-</blockquote>
-<h3>A Talk I Recommend</h3>
-<iframe src="https://www.youtube.com/embed/9R-mDPbJY6s" width="560" height="315" title="YouTube video: Recommended talk" allowfullscreen></iframe>
-</aside>
-<hr>
-<section id="skills">
-<h2>Skills</h2>
-<div class="skills-grid">
-<div>
-<h3>Programming Skills</h3>
-<ul>
-<li>Programming
-<ul>
-<li>Python</li>
-<li>C++</li>
-<li>C</li>
-</ul>
-</li>
-<li>Web Development
-<ul>
-<li><abbr title="HyperText Markup Language">HTML</abbr></li>
-<li>CSS</li>
-<li>JavaScript</li>
-</ul>
-</li>
-<li>Cybersecurity</li>
-<li>Linux and Bash</li>
-</ul>
-</div>
-<div>
-<h3>Skill Levels</h3>
-<p class="skill-level">
-<label for="lvl-html">HTML</label>
-<meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-</p>
-<p class="skill-level">
-<label for="lvl-python">Python</label>
-<meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-</p>
-<p class="skill-level">
-<label for="lvl-js">JavaScript</label>
-<meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
-</p>
-<h3>My Skills Chart</h3>
-<canvas id="skillsChart" width="300" height="150">A chart showing my skill levels.</canvas>
-</div>
-<div>
-<h3>My Learning Roadmap</h3>
-<ol>
-<li>Improve programming fundamentals</li>
-<li>Learn advanced data structures and algorithms</li>
-<li>Build full-stack applications</li>
-<li>Explore cybersecurity</li>
-</ol>
-</div>
-<div>
-<h3>Tools I Use</h3>
-<dl>
-<dt>Visual Studio Code</dt>
-<dd>My main code editor.</dd>
-<dt>Google Chrome DevTools</dt>
-<dd>For testing and debugging web pages.</dd>
-<dt>Git and GitHub</dt>
-<dd>For version control and collaboration.</dd>
-</dl>
-</div>
-</div>
-</section>
-<hr>
-<section id="projects">
-<h2>Projects</h2>
-<div class="project-grid">
-<article class="card">
-<h3>WIFI Crasher</h3>
-<img src="images/project-wifi-crasher.png" alt="WIFI Crasher project" width="300">
-<p>A Python-based project focused on learning about wireless network security.</p>
-<p><strong>Technology:</strong> Python</p>
-</article>
-<article class="card">
-<h3>Project Delta</h3>
-<img src="images/project-delta.png" alt="Project Delta" width="300">
-<p>A C++ project focused on network scanning and DNS tracking.</p>
-<p><strong>Technology:</strong> C++</p>
-</article>
-<article class="card">
-<h3>Dino Game</h3>
-<img src="images/project-dino-game.png" alt="Dino Game project" width="300">
-<p>A simple dinosaur game developed using C++.</p>
-<p><strong>Technology:</strong> C++</p>
-</article>
-</div>
-<p><a href="projects.html">See all my projects</a></p>
-</section>
-<hr>
-<section id="education">
-<h2>Education</h2>
-<p>
-<strong><abbr title="Bachelor of Science">BSc</abbr> in Software Engineering</strong><br>
-<abbr title="Addis Ababa Science and Technology University">AASTU</abbr><br>
-<time datetime="2023-09">September 2023</time> – present
-</p>
-<p>
-<label for="degree">Degree progress:</label>
-<progress id="degree" value="40" max="100">40%</progress> 40%
-</p>
-<h3>Academic Record</h3>
-<table border="1">
-<caption>Academic Course Summary</caption>
-<thead>
-<tr><th>Year</th><th>Semester</th><th>Course</th><th>Credit Hours</th><th>Grade</th></tr>
-</thead>
-<tbody>
-<tr><td rowspan="2">Year 1</td><td>Semester I</td><td>Fundamentals of Programming</td><td>5</td><td>A</td></tr>
-<tr><td>Semester II</td><td>Object-Oriented Programming</td><td>5</td><td>A</td></tr>
-<tr><td rowspan="2">Year 2</td><td>Semester I</td><td>Data Structures and Algorithms</td><td>5</td><td>A-</td></tr>
-<tr><td>Semester II</td><td>Internet Programming</td><td>5</td><td>A</td></tr>
-</tbody>
-<tfoot>
-<tr><th colspan="3">Total Credit Hours</th><th colspan="2">20</th></tr>
-</tfoot>
-</table>
-</section>
-<hr>
-<section id="contact">
-<h2>Contact Me</h2>
-<div class="contact-links">
-<p>Email: <a href="mailto:befikirshimelis20@gmail.com">befikirshimelis20@gmail.com</a></p>
-<p>Phone: <a href="tel:+251966734773">+251&nbsp;966&nbsp;734&nbsp;773</a></p>
-<p>GitHub: <a href="https://github.com/squidward404" target="_blank">squidward404</a></p>
-<p>LinkedIn: <a href="https://www.linkedin.com/in/befikir-shimelis" target="_blank">LinkedIn Profile</a></p>
-<p>CV: <a href="files/cv.pdf" download>Download CV</a></p>
-</div>
-<h3>Connect With Me</h3>
-<img src="images/connect-banner.png" alt="Contact links to GitHub, LinkedIn and email" usemap="#contactmap" width="600" height="200">
-<map name="contactmap">
-<area shape="rect" coords="0,0,200,200" href="https://github.com/squidward404" alt="GitHub">
-<area shape="circle" coords="300,100,90" href="https://www.linkedin.com/in/befikir-shimelis" alt="LinkedIn">
-<area shape="rect" coords="400,0,600,200" href="mailto:befikirshimelis20@gmail.com" alt="Email">
-</map>
-<h3>Where I Study</h3>
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3187.428047860023!2d38.807178473884825!3d8.88517069122602!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b82a7e392203f%3A0xb05f440eacc98f9f!2sAddis%20Ababa%20Science%20and%20Technology%20University!5e1!3m2!1sen!2set!4v1793905138808!5m2!1sen!2set%22%20width=%22600%22%20height=%22450%22%20style=%22border:0;%22%20allowfullscreen=%22%22%20loading=%22lazy%22%20referrerpolicy=%22strict-origin-when-cross-origin" width="600" height="300" title="Map of Addis Ababa Science and Technology University"></iframe>
-<h3>Send Me a Message</h3>
-<form action="thank-you.html" method="get">
-<fieldset>
-<legend>Your Details</legend>
-<label for="fullname">Full Name:</label>
-<input type="text" id="fullname" name="fullname" required>
-<br><br>
-<label for="email">Email:</label>
-<input type="email" id="email" name="email" required>
-<br><br>
-<label for="phone">Phone:</label>
-<input type="tel" id="phone" name="phone" pattern="0[79][0-9]{8}" title="Enter a valid 10-digit Ethiopian phone number">
-<br><br>
-</fieldset>
-<fieldset>
-<legend>Project Information</legend>
-<label for="reason">Reason for Contact:</label>
-<select id="reason" name="reason" required>
-<option value="">Select a reason</option>
-<option value="project">Project Collaboration</option>
-<option value="job">Job Opportunity</option>
-<option value="question">General Question</option>
-</select>
-<br><br>
-<label for="date">Preferred Contact Date:</label>
-<input type="date" id="date" name="date">
-<br><br>
-<label for="duration">Estimated Duration (weeks):</label>
-<input type="number" id="duration" name="duration" min="1" max="52">
-<br><br>
-<label for="budget">Estimated Budget:</label>
-<input type="number" id="budget" name="budget" min="0">
-<br><br>
-<label for="attachment">Attach a File:</label>
-<input type="file" id="attachment" name="attachment">
-<br><br>
-<label for="color">Project Color:</label>
-<input type="color" id="color" name="color">
-<br><br>
-<label for="priority">Project Priority:</label>
-<input type="range" id="priority" name="priority" min="1" max="10">
-<br><br>
-</fieldset>
-<fieldset>
-<legend>Your Message</legend>
-<p>Preferred Contact Method:</p>
-<input type="radio" id="emailContact" name="contactMethod" value="email">
-<label for="emailContact">Email</label>
-<input type="radio" id="phoneContact" name="contactMethod" value="phone">
-<label for="phoneContact">Phone</label>
-<br><br>
-<label for="message">Message:</label>
-<br>
-<textarea id="message" name="message" rows="6" cols="40" required></textarea>
-<br><br>
-<input type="checkbox" id="copy" name="copy" value="yes">
-<label for="copy">I would like a copy of my message.</label>
-<br><br>
-</fieldset>
-<button type="submit">Submit</button>
-<button type="reset">Reset</button>
-</form>
-</section>
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="images/profile.jpg" alt="Profile picture of Befikir Shimelis" width="180">
+        <p>I am a third-year Software Engineering student at Addis Ababa Science and Technology University. I enjoy building websites and learning how technology can solve real-world problems.</p>
+        <p>I am interested in full-stack web development, programming and cybersecurity.</p>
+
+        <h3>Programming Languages</h3>
+        <p>Python, C++, Bash, C and JavaScript.</p>
+
+        <h3>Fun Fact</h3>
+        <p>I drink around 2 litres of H<sub>2</sub>O while coding.</p>
+
+        <h3>Currently Reading</h3>
+        <p><cite>Clean Code</cite> by Robert C. Martin.</p>
+
+        <p>My favourite tag is &lt;main&gt;, because it tells the browser where the important content is &amp; helps screen readers.</p>
+
+        <h3>Hear My Introduction</h3>
+        <audio controls>
+            <source src="media/intro.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <aside>
+        <h2>What Inspires Me</h2>
+        <blockquote>
+            "The best way to predict the future is to invent it."
+            <cite>— Alan Kay</cite>
+        </blockquote>
+
+        <h3>A Talk I Recommend</h3>
+        <iframe src="https://www.youtube.com/embed/9R-mDPbJY6s" width="560" height="315" title="YouTube video: Recommended talk" allowfullscreen></iframe>
+    </aside>
+
+    <hr>
+
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <h3>Programming Skills</h3>
+        <ul>
+            <li>Programming
+                <ul>
+                    <li>Python</li>
+                    <li>C++</li>
+                    <li>C</li>
+                </ul>
+            </li>
+            <li>Web Development
+                <ul>
+                    <li><abbr title="HyperText Markup Language">HTML</abbr></li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </li>
+            <li>Cybersecurity</li>
+            <li>Linux and Bash</li>
+        </ul>
+
+        <h3>Skill Levels</h3>
+        <p class="skill-level">
+            <label for="lvl-html">HTML</label>
+            <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+        </p>
+        <p class="skill-level">
+            <label for="lvl-python">Python</label>
+            <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+        </p>
+        <p class="skill-level">
+            <label for="lvl-js">JavaScript</label>
+            <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
+        </p>
+
+        <h3>My Skills Chart</h3>
+        <canvas id="skillsChart" width="300" height="150">A chart showing my skill levels.</canvas>
+
+        <h3>Learning Roadmap</h3>
+        <ol>
+            <li>Improve programming fundamentals</li>
+            <li>Learn advanced data structures and algorithms</li>
+            <li>Build full-stack applications</li>
+            <li>Explore cybersecurity</li>
+        </ol>
+
+        <h3>Tools I Use</h3>
+        <dl>
+            <dt>Visual Studio Code</dt>
+            <dd>My main code editor.</dd>
+            <dt>Google Chrome DevTools</dt>
+            <dd>For testing and debugging web pages.</dd>
+            <dt>Git and GitHub</dt>
+            <dd>For version control and collaboration.</dd>
+        </dl>
+    </section>
+
+    <hr>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="table-wrap">
+            <table>
+                <caption>Project Summary</caption>
+                <thead>
+                    <tr>
+                        <th>Project</th>
+                        <th>Description</th>
+                        <th>Technology</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>WIFI Crasher</td>
+                        <td>Wi-Fi security testing tool.</td>
+                        <td>Python</td>
+                    </tr>
+                    <tr>
+                        <td>Project Delta</td>
+                        <td>Network scanner and DNS tracker.</td>
+                        <td>C++</td>
+                    </tr>
+                    <tr>
+                        <td>Dino Game</td>
+                        <td>A simple dinosaur game.</td>
+                        <td>C++</td>
+                    </tr>
+                    <tr>
+                        <td>Campus Cashmap</td>
+                        <td>A PWA for tracking student expenses.</td>
+                        <td>Web Technologies</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p><a href="projects.html">View detailed project information</a></p>
+    </section>
+
+    <hr>
+
+    <section id="education">
+        <h2>Education</h2>
+        <p>
+            <strong><abbr title="Bachelor of Science">BSc</abbr> in Software Engineering</strong><br>
+            <abbr title="Addis Ababa Science and Technology University">AASTU</abbr><br>
+            <time datetime="2023-09">September 2023</time> – present
+        </p>
+
+        <p>
+            <label for="degree">Degree progress:</label>
+            <progress id="degree" value="40" max="100">40%</progress> 40%
+        </p>
+
+        <h3>Academic Record</h3>
+        <div class="table-wrap">
+            <table>
+                <caption>Academic Course Summary</caption>
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Semester</th>
+                        <th>Course</th>
+                        <th>Credit Hours</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2">Year 1</td>
+                        <td>Semester I</td>
+                        <td>Fundamentals of Programming</td>
+                        <td>5</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>Semester II</td>
+                        <td>Object-Oriented Programming</td>
+                        <td>5</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">Year 2</td>
+                        <td>Semester I</td>
+                        <td>Data Structures and Algorithms</td>
+                        <td>5</td>
+                        <td>A-</td>
+                    </tr>
+                    <tr>
+                        <td>Semester II</td>
+                        <td>Internet Programming</td>
+                        <td>5</td>
+                        <td>A</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="3">Total Credit Hours</th>
+                        <th colspan="2">20</th>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <a href="mailto:befikirshimelis20@gmail.com">befikirshimelis20@gmail.com</a></p>
+        <p>Phone: <a href="tel:+251966734773">+251&nbsp;966&nbsp;734&nbsp;773</a></p>
+        <p>GitHub: <a href="https://github.com/squidward404" target="_blank">squidward404</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/befikir-shimelis" target="_blank">LinkedIn Profile</a></p>
+
+        <h3>Connect With Me</h3>
+        <img src="images/connect-banner.png" alt="Contact links to GitHub, LinkedIn and email" usemap="#contactmap" width="600" height="200">
+        <map name="contactmap">
+            <area shape="rect" coords="0,0,200,200" href="https://github.com/squidward404" alt="GitHub">
+            <area shape="circle" coords="300,100,90" href="https://www.linkedin.com/in/befikir-shimelis" alt="LinkedIn">
+            <area shape="rect" coords="400,0,600,200" href="mailto:befikirshimelis20@gmail.com" alt="Email">
+        </map>
+
+        <h3>Where I Study</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3187.428047860023!2d38.807178473884825!3d8.88517069122602!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b82a7e392203f%3A0xb05f440eacc98f9f!2sAddis%20Ababa%20Science%20and%20Technology%20University!5e1!3m2!1sen!2set!4v1793905138808!5m2!1sen!2set%22%20width=%22600%22%20height=%22450%22%20style=%22border:0;%22%20allowfullscreen=%22%22%20loading=%22lazy%22%20referrerpolicy=%22strict-origin-when-cross-origin" width="600" height="300" title="Map of Addis Ababa Science and Technology University"></iframe>
+
+        <h3>Send Me a Message</h3>
+        <form action="thank-you.html" method="get">
+            <fieldset>
+                <legend>Your Details</legend>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" pattern="0[79][0-9]{8}" title="Enter a valid 10-digit Ethiopian phone number">
+                <br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Project Information</legend>
+                <label for="reason">Reason for Contact:</label>
+                <select id="reason" name="reason" required>
+                    <option value="">Select a reason</option>
+                    <option value="project">Project Collaboration</option>
+                    <option value="job">Job Opportunity</option>
+                    <option value="question">General Question</option>
+                </select>
+                <br><br>
+                <label for="date">Preferred Contact Date:</label>
+                <input type="date" id="date" name="date">
+                <br><br>
+                <label for="duration">Estimated Duration (weeks):</label>
+                <input type="number" id="duration" name="duration" min="1" max="52">
+                <br><br>
+                <label for="budget">Estimated Budget:</label>
+                <input type="number" id="budget" name="budget" min="0">
+                <br><br>
+                <label for="attachment">Attach a File:</label>
+                <input type="file" id="attachment" name="attachment">
+                <br><br>
+                <label for="color">Project Color:</label>
+                <input type="color" id="color" name="color">
+                <br><br>
+                <label for="priority">Project Priority:</label>
+                <input type="range" id="priority" name="priority" min="1" max="10">
+                <br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your Message</legend>
+                <p>Preferred Contact Method:</p>
+                <input type="radio" id="emailContact" name="contactMethod" value="email">
+                <label for="emailContact">Email</label>
+                <input type="radio" id="phoneContact" name="contactMethod" value="phone">
+                <label for="phoneContact">Phone</label>
+                <br><br>
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message" rows="6" cols="40" required></textarea>
+                <br><br>
+                <input type="checkbox" id="copy" name="copy" value="yes">
+                <label for="copy">I would like a copy of my message.</label>
+                <br><br>
+            </fieldset>
+
+            <button type="submit" class="btn">Submit</button>
+            <button type="reset" class="btn btn-secondary">Reset</button>
+        </form>
+    </section>
 </main>
+
 <footer>
-<p>&copy; 2026 Befikir Shimelis. All rights reserved.</p>
-<p>Last updated: <time datetime="2026-11-05">5 November 2026</time></p>
-<a href="#top">Back to Top</a>
+    <p>&copy; 2026 Befikir Shimelis. All rights reserved.</p>
+    <p>Last updated: <time datetime="2026-11-05">5 November 2026</time></p>
+    <a href="#top">Back to Top</a>
 </footer>
+
 <script>
 const canvas = document.getElementById('logo');
 const ctx = canvas.getContext('2d');
+
 ctx.fillStyle = "#1f5fa8";
 ctx.fillRect(0, 0, 120, 120);
 ctx.beginPath();
@@ -284,6 +348,7 @@ ctx.fillText("BS", 60, 62);
 
 const chart = document.getElementById('skillsChart');
 const chartCtx = chart.getContext('2d');
+
 chartCtx.fillStyle = "#1f5fa8";
 chartCtx.fillRect(30, 34, 40, 96);
 chartCtx.fillRect(120, 46, 40, 84);
@@ -295,6 +360,5 @@ chartCtx.fillText("HTML", 50, 145);
 chartCtx.fillText("Python", 140, 145);
 chartCtx.fillText("JavaScript", 230, 145);
 </script>
-<a href="#top" class="back-to-top">↑ Top</a>
 </body>
 </html>

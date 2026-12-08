@@ -2,114 +2,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Projects developed by Befikir Shimelis, a Software Engineering student.">
-<meta name="keywords" content="Befikir Shimelis, projects, software engineering, programming">
-<meta name="author" content="Befikir Shimelis">
-<title>My Projects | Befikir Shimelis</title>
-<link rel="icon" type="image/png" href="images/favicon.png">
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects developed by Befikir Shimelis, a Software Engineering student.">
+    <meta name="keywords" content="Befikir Shimelis, projects, software engineering, programming">
+    <meta name="author" content="Befikir Shimelis">
+    <title>My Projects | Befikir Shimelis</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header>
-<h1>My Projects</h1>
-<nav><a href="index.html">Back to Home</a></nav>
+<header id="top">
+    <h1>My Projects</h1>
+    <nav>
+        <a href="index.html">Back to Home</a>
+    </nav>
 </header>
+
 <main>
-<section>
-<h2>Project Summary</h2>
-<table border="1">
-<caption>My Project Overview</caption>
-<thead>
-<tr><th>Project</th><th>Description</th><th>Technology</th></tr>
-</thead>
-<tbody>
-<tr><td>WIFI Crasher</td><td>Wi-Fi security testing tool.</td><td>Python</td></tr>
-<tr><td>Project Delta</td><td>Network scanner and DNS tracker.</td><td>C++</td></tr>
-<tr><td>Dino Game</td><td>A simple dinosaur game.</td><td>C++</td></tr>
-<tr><td>Campus Cashmap</td><td>A PWA for tracking student expenses.</td><td>Web Technologies</td></tr>
-</tbody>
-</table>
-</section>
-<section>
-<h2>Project Details</h2>
-<article class="card">
-<h3>WIFI Crasher</h3>
-<img class="screenshot" src="images/project-wifi-crasher.png" alt="WIFI Crasher project" width="300">
-<p>A Python-based tool developed for Wi-Fi security testing and learning about wireless network security.</p>
-<details>
-<summary>How I built it</summary>
-<ol>
-<li>Planned the project features.</li>
-<li>Used Python to implement the functionality.</li>
-<li>Tested the program.</li>
-</ol>
-</details>
-<h4>Technologies</h4>
-<ul><li>Python</li><li>Networking</li></ul>
-</article>
-<article class="card">
-<h3>Project Delta</h3>
-<img class="screenshot" src="images/project-delta.png" alt="Project Delta network scanner" width="300">
-<p>A C++ project focused on network scanning and DNS tracking.</p>
-<details>
-<summary>How I built it</summary>
-<ol>
-<li>Designed the project structure.</li>
-<li>Implemented the network scanning functionality.</li>
-<li>Tested the program.</li>
-</ol>
-</details>
-<h4>Technologies</h4>
-<ul><li>C++</li><li>Networking</li></ul>
-</article>
-<article class="card">
-<h3>Dino Game</h3>
-<img class="screenshot" src="images/project-dino-game.png" alt="Dino Game project" width="300">
-<p>A simple dinosaur game developed using C++ and object-oriented programming.</p>
-<details>
-<summary>How I built it</summary>
-<ol>
-<li>Created the game structure.</li>
-<li>Implemented the dinosaur and obstacles.</li>
-<li>Added game mechanics.</li>
-</ol>
-</details>
-<h4>Technologies</h4>
-<ul><li>C++</li><li>Object-Oriented Programming</li></ul>
-</article>
-<article class="card">
-<h3>Campus Cashmap <span class="badge">New</span></h3>
-<img class="screenshot" src="images/project-campus-cashmap.png" alt="Campus Cashmap project" width="300">
-<p>A simple progressive web application designed to help university students track their expenses.</p>
-<details>
-<summary>How I built it</summary>
-<ol>
-<li>Identified the problem students face when tracking expenses.</li>
-<li>Designed the application structure.</li>
-<li>Implemented the main features.</li>
-</ol>
-</details>
-<h4>Technologies</h4>
-<ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-</article>
-<article class="card">
-<h3>Simple Calculator</h3>
-<p>A simple calculator written in Python. It performs basic arithmetic operations using user input.</p>
-<h4>Watch the Demo</h4>
-<video controls poster="images/project-demo-poster.jpg" width="640" height="360">
-<source src="media/project-demo.mp4" type="video/mp4">
-<source src="media/project-demo.webm" type="video/webm">
-<track src="media/project-demo.vtt" kind="captions" srclang="en" label="English" default>
-Your browser does not support the video element.
-</video>
-</article>
-</section>
+    <section>
+        <h2>Project Summary</h2>
+        <div class="table-wrap">
+            <table>
+                <caption>My Project Overview</caption>
+                <thead>
+                    <tr>
+                        <th>Project</th>
+                        <th>Description</th>
+                        <th>Technology</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>WIFI Crasher</td>
+                        <td>Wi-Fi security testing tool.</td>
+                        <td>Python</td>
+                    </tr>
+                    <tr>
+                        <td>Project Delta</td>
+                        <td>Network scanner and DNS tracker.</td>
+                        <td>C++</td>
+                    </tr>
+                    <tr>
+                        <td>Dino Game</td>
+                        <td>A simple dinosaur game.</td>
+                        <td>C++</td>
+                    </tr>
+                    <tr>
+                        <td>Campus Cashmap</td>
+                        <td>A PWA for tracking student expenses.</td>
+                        <td>Web Technologies</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2>Project Details</h2>
+
+        <article class="card">
+            <h3>WIFI Crasher</h3>
+            <img src="images/project-wifi-crasher.png" alt="WIFI Crasher project" width="300">
+            <p>A Python-based tool developed for Wi-Fi security testing and learning about wireless network security.</p>
+            <details>
+                <summary>How I built it</summary>
+                <ol>
+                    <li>Planned the project features.</li>
+                    <li>Used Python to implement the functionality.</li>
+                    <li>Tested the program.</li>
+                </ol>
+            </details>
+            <h4>Technologies</h4>
+            <ul>
+                <li>Python</li>
+                <li>Networking</li>
+            </ul>
+        </article>
+
+        <article class="card">
+            <h3>Project Delta</h3>
+            <img src="images/project-delta.png" alt="Project Delta network scanner" width="300">
+            <p>A C++ project focused on network scanning and DNS tracking.</p>
+            <details>
+                <summary>How I built it</summary>
+                <ol>
+                    <li>Designed the project structure.</li>
+                    <li>Implemented the network scanning functionality.</li>
+                    <li>Tested the program.</li>
+                </ol>
+            </details>
+            <h4>Technologies</h4>
+            <ul>
+                <li>C++</li>
+                <li>Networking</li>
+            </ul>
+        </article>
+
+        <article class="card">
+            <h3>Dino Game</h3>
+            <img src="images/project-dino-game.png" alt="Dino Game project" width="300">
+            <p>A simple dinosaur game developed using C++ and object-oriented programming.</p>
+            <details>
+                <summary>How I built it</summary>
+                <ol>
+                    <li>Created the game structure.</li>
+                    <li>Implemented the dinosaur and obstacles.</li>
+                    <li>Added game mechanics.</li>
+                </ol>
+            </details>
+            <h4>Technologies</h4>
+            <ul>
+                <li>C++</li>
+                <li>Object-Oriented Programming</li>
+            </ul>
+        </article>
+
+        <article class="card">
+            <h3>Campus Cashmap</h3>
+            <img src="images/project-campus-cashmap.png" alt="Campus Cashmap project" width="300">
+            <p>A simple progressive web application designed to help university students track their expenses.</p>
+            <details>
+                <summary>How I built it</summary>
+                <ol>
+                    <li>Identified the problem students face when tracking expenses.</li>
+                    <li>Designed the application structure.</li>
+                    <li>Implemented the main features.</li>
+                </ol>
+            </details>
+            <h4>Technologies</h4>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </article>
+
+        <article class="card">
+            <h3>Simple Calculator</h3>
+            <p>A simple calculator written in Python. It performs basic arithmetic operations using user input.</p>
+            <h4>Watch the Demo</h4>
+            <video controls poster="images/project-demo-poster.jpg" width="640" height="360">
+                <source src="media/project-demo.mp4" type="video/mp4">
+                <source src="media/project-demo.webm" type="video/webm">
+                <track src="media/project-demo.vtt" kind="captions" srclang="en" label="English" default>
+                Your browser does not support the video element.
+            </video>
+        </article>
+    </section>
 </main>
+
 <footer>
-<p>&copy; 2026 Befikir Shimelis. All rights reserved.</p>
-<p><a href="index.html">Back to Home</a></p>
+    <p>&copy; 2026 Befikir Shimelis. All rights reserved.</p>
+    <p><a href="index.html">Back to Home</a></p>
+    <a href="#top">Back to Top</a>
 </footer>
 </body>
 </html>
